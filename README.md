@@ -10,7 +10,7 @@
 
 #### 🔭 Latest releases I've contributed to
 
-- [vanpariyar/wordpress-plugins](https://github.com/vanpariyar/wordpress-plugins) ([wp-post-views/v1.23.5](https://github.com/vanpariyar/wordpress-plugins/releases/tag/wp-post-views/v1.23.5), today) - WordPress Plugins
+- [vanpariyar/wordpress-plugins](https://github.com/vanpariyar/wordpress-plugins) ([social-gallery-block/v2.2.1](https://github.com/vanpariyar/wordpress-plugins/releases/tag/social-gallery-block/v2.2.1), 1 day ago) - WordPress Plugins
 - [sahajananddigital/wordpress-plugins](https://github.com/sahajananddigital/wordpress-plugins) ([static-search-index/v1.0.3](https://github.com/sahajananddigital/wordpress-plugins/releases/tag/static-search-index/v1.0.3), 2 weeks ago) - 
 - [vanpariyar/social-gallery-block](https://github.com/vanpariyar/social-gallery-block) ([2.2.0](https://github.com/vanpariyar/social-gallery-block/releases/tag/2.2.0), 2 weeks ago) - This is the Gutenberg Plugin that fetch the data From the Public Instagram user.
 - [vanpariyar/wp-post-views](https://github.com/vanpariyar/wp-post-views) ([1.23.4](https://github.com/vanpariyar/wp-post-views/releases/tag/1.23.4), 2 months ago) - This is the simple plugin that counts the views of the your wordpress website
@@ -18,15 +18,15 @@
 
 #### 🔨 My recent Pull Requests
 
-- [Update wordpress deploy](https://github.com/vanpariyar/wordpress-plugins/pull/6) on [vanpariyar/wordpress-plugins](https://github.com/vanpariyar/wordpress-plugins) (today)
-- [Update Workflow](https://github.com/vanpariyar/wordpress-plugins/pull/5) on [vanpariyar/wordpress-plugins](https://github.com/vanpariyar/wordpress-plugins) (today)
-- [Imrpove engine](https://github.com/vanpariyar/wordpress-plugins/pull/3) on [vanpariyar/wordpress-plugins](https://github.com/vanpariyar/wordpress-plugins) (today)
-- [Feature/helpdesk improvement](https://github.com/sahajananddigital/Gurukul-ERP-for-WordPress/pull/3) on [sahajananddigital/Gurukul-ERP-for-WordPress](https://github.com/sahajananddigital/Gurukul-ERP-for-WordPress) (1 week ago)
-- [Updated Gitsuppoert plugin](https://github.com/sahajananddigital/wordpress-plugins/pull/5) on [sahajananddigital/wordpress-plugins](https://github.com/sahajananddigital/wordpress-plugins) (2 weeks ago)
+- [update](https://github.com/vanpariyar/wordpress-plugins/pull/16) on [vanpariyar/wordpress-plugins](https://github.com/vanpariyar/wordpress-plugins) (1 day ago)
+- [Update README with merger information](https://github.com/vanpariyar/wp-post-views/pull/60) on [vanpariyar/wp-post-views](https://github.com/vanpariyar/wp-post-views) (1 day ago)
+- [Update wordpress deploy](https://github.com/vanpariyar/wordpress-plugins/pull/6) on [vanpariyar/wordpress-plugins](https://github.com/vanpariyar/wordpress-plugins) (1 day ago)
+- [Update Workflow](https://github.com/vanpariyar/wordpress-plugins/pull/5) on [vanpariyar/wordpress-plugins](https://github.com/vanpariyar/wordpress-plugins) (1 day ago)
+- [Imrpove engine](https://github.com/vanpariyar/wordpress-plugins/pull/3) on [vanpariyar/wordpress-plugins](https://github.com/vanpariyar/wordpress-plugins) (1 day ago)
 
 #### 📜 My recent blog posts
 
-- [FreeScout on HestiaCP: Fixing 500 Internal Server Errors](https://vanpariyar.in/blog/freescout-on-hestiacp-fixing-500-internal-server-errors/) (4 months ago)
+- [FreeScout on HestiaCP: Fixing 500 Internal Server Errors](https://vanpariyar.in/blog/freescout-on-hestiacp-fixing-500-internal-server-errors/) (5 months ago)
 - [From Community Pain to AI Products: Takeaways from Open Source Weekends](https://vanpariyar.in/blog/from-community-pain-to-ai-products-takeaways-from-open-source-weekends/) (5 months ago)
 - [Spiritual Youtube Series that i recommend to watch instead of binge watching](https://vanpariyar.in/blog/spiritual-youtube-series-that-i-recommend-to-watch-instead-of-binge-watching/) (6 months ago)
 - [Technical Post-Mortem: Why Real-Time Collaboration Was Pulled from WordPress 7.0](https://vanpariyar.in/blog/technical-post-mortem-why-real-time-collaboration-was-pulled-from-wordpress-7-0/) (6 months ago)
