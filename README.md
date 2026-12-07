@@ -10,7 +10,7 @@
 
 #### 🔭 Latest releases I've contributed to
 
-- [vanpariyar/wordpress-plugins](https://github.com/vanpariyar/wordpress-plugins) ([wp-post-views/v1.23.6](https://github.com/vanpariyar/wordpress-plugins/releases/tag/wp-post-views/v1.23.6), 2 days ago) - WordPress Plugins
+- [vanpariyar/wordpress-plugins](https://github.com/vanpariyar/wordpress-plugins) ([wp-post-views/v1.23.6](https://github.com/vanpariyar/wordpress-plugins/releases/tag/wp-post-views/v1.23.6), 3 days ago) - WordPress Plugins
 - [sahajananddigital/wordpress-plugins](https://github.com/sahajananddigital/wordpress-plugins) ([static-search-index/v1.0.3](https://github.com/sahajananddigital/wordpress-plugins/releases/tag/static-search-index/v1.0.3), 2 weeks ago) - 
 - [vanpariyar/social-gallery-block](https://github.com/vanpariyar/social-gallery-block) ([2.2.0](https://github.com/vanpariyar/social-gallery-block/releases/tag/2.2.0), 3 weeks ago) - This is the Gutenberg Plugin that fetch the data From the Public Instagram user.
 - [vanpariyar/wp-post-views](https://github.com/vanpariyar/wp-post-views) ([1.23.4](https://github.com/vanpariyar/wp-post-views/releases/tag/1.23.4), 2 months ago) - This is the simple plugin that counts the views of the your wordpress website
@@ -18,11 +18,11 @@
 
 #### 🔨 My recent Pull Requests
 
-- [Update wp post views](https://github.com/vanpariyar/wordpress-plugins/pull/17) on [vanpariyar/wordpress-plugins](https://github.com/vanpariyar/wordpress-plugins) (2 days ago)
-- [update](https://github.com/vanpariyar/wordpress-plugins/pull/16) on [vanpariyar/wordpress-plugins](https://github.com/vanpariyar/wordpress-plugins) (4 days ago)
-- [Update README with merger information](https://github.com/vanpariyar/wp-post-views/pull/60) on [vanpariyar/wp-post-views](https://github.com/vanpariyar/wp-post-views) (4 days ago)
-- [Update wordpress deploy](https://github.com/vanpariyar/wordpress-plugins/pull/6) on [vanpariyar/wordpress-plugins](https://github.com/vanpariyar/wordpress-plugins) (4 days ago)
-- [Update Workflow](https://github.com/vanpariyar/wordpress-plugins/pull/5) on [vanpariyar/wordpress-plugins](https://github.com/vanpariyar/wordpress-plugins) (4 days ago)
+- [Update wp post views](https://github.com/vanpariyar/wordpress-plugins/pull/17) on [vanpariyar/wordpress-plugins](https://github.com/vanpariyar/wordpress-plugins) (3 days ago)
+- [update](https://github.com/vanpariyar/wordpress-plugins/pull/16) on [vanpariyar/wordpress-plugins](https://github.com/vanpariyar/wordpress-plugins) (5 days ago)
+- [Update README with merger information](https://github.com/vanpariyar/wp-post-views/pull/60) on [vanpariyar/wp-post-views](https://github.com/vanpariyar/wp-post-views) (5 days ago)
+- [Update wordpress deploy](https://github.com/vanpariyar/wordpress-plugins/pull/6) on [vanpariyar/wordpress-plugins](https://github.com/vanpariyar/wordpress-plugins) (5 days ago)
+- [Update Workflow](https://github.com/vanpariyar/wordpress-plugins/pull/5) on [vanpariyar/wordpress-plugins](https://github.com/vanpariyar/wordpress-plugins) (5 days ago)
 
 #### 📜 My recent blog posts
 
@@ -35,7 +35,7 @@
 #### 📓 Gists I wrote
 
 - [How to fetch sites using wget / Make website static ](https://gist.github.com/766ef11b8b0df51532d9caa859e1fa84) (1 year ago)
-- [Fix Google Appscript error, CORS](https://gist.github.com/c198a2ab9912c97a8eea002f71f61b0d) (1 year ago)
+- [Fix Google Appscript error, CORS](https://gist.github.com/c198a2ab9912c97a8eea002f71f61b0d) (2 years ago)
 - [How to Migrate website Database from Mysql to Sqlite or vice versa](https://gist.github.com/720f04a57721e24eb2af2b1112ec89c4) (2 years ago)
 - [How to fix Unix socket error in Docker in WSL2](https://gist.github.com/c3e90157b6aec1f19ae9462941412672) (2 years ago)
 - [Day to day customisation needed for code so making one plugin to reuse in every plugin ](https://gist.github.com/95880b458a6110bb9f4d8c588cb4f119) (3 years ago)
@@ -45,7 +45,7 @@ https://github.com/vanpariyar/books
 
 #### ⭐ Recent Stars
 
-- [stuttter/ludicrousdb](https://github.com/stuttter/ludicrousdb) - LudicrousDB is an advanced database interface for WordPress that supports replication, failover, load balancing, &amp; partitioning (3 days ago)
+- [stuttter/ludicrousdb](https://github.com/stuttter/ludicrousdb) - LudicrousDB is an advanced database interface for WordPress that supports replication, failover, load balancing, &amp; partitioning (4 days ago)
 - [miroslavpejic85/mirotalk](https://github.com/miroslavpejic85/mirotalk) - 🚀 Open-source, self-hosted P2P WebRTC video conferencing for fast, private real-time communication. Create browser-based meeting rooms with no downloads or time limits, plus screen sharing, chat, whiteboard, recording, and collaboration. (1 month ago)
 - [sumanbasuli/bhranti](https://github.com/sumanbasuli/bhranti) - An AI assistant for WordPress that helps you write content, edit pages, and manage site tasks through chat—with native AI connectors, configurable permissions, approvals, and activity logs. (1 month ago)
 - [cheey2003/fuzzify-search](https://github.com/cheey2003/fuzzify-search) - Instant results for native WordPress search forms without database calls. Works for both static and dynamic sites (1 month ago)
