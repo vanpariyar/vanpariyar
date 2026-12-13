@@ -10,9 +10,9 @@
 
 #### 🔭 Latest releases I've contributed to
 
-- [vanpariyar/wordpress-plugins](https://github.com/vanpariyar/wordpress-plugins) ([sahajanand-post-to-speech/v1.1.1](https://github.com/vanpariyar/wordpress-plugins/releases/tag/sahajanand-post-to-speech/v1.1.1), 3 days ago) - WordPress Plugins
+- [vanpariyar/wordpress-plugins](https://github.com/vanpariyar/wordpress-plugins) ([sahajanand-post-to-speech/v1.1.1](https://github.com/vanpariyar/wordpress-plugins/releases/tag/sahajanand-post-to-speech/v1.1.1), 4 days ago) - WordPress Plugins
 - [sahajananddigital/wordpress-plugins](https://github.com/sahajananddigital/wordpress-plugins) ([static-search-index/v1.0.3](https://github.com/sahajananddigital/wordpress-plugins/releases/tag/static-search-index/v1.0.3), 3 weeks ago) - 
-- [vanpariyar/social-gallery-block](https://github.com/vanpariyar/social-gallery-block) ([2.2.0](https://github.com/vanpariyar/social-gallery-block/releases/tag/2.2.0), 4 weeks ago) - This is the Gutenberg Plugin that fetch the data From the Public Instagram user.
+- [vanpariyar/social-gallery-block](https://github.com/vanpariyar/social-gallery-block) ([2.2.0](https://github.com/vanpariyar/social-gallery-block/releases/tag/2.2.0), 1 month ago) - This is the Gutenberg Plugin that fetch the data From the Public Instagram user.
 - [vanpariyar/wp-post-views](https://github.com/vanpariyar/wp-post-views) ([1.23.4](https://github.com/vanpariyar/wp-post-views/releases/tag/1.23.4), 2 months ago) - This is the simple plugin that counts the views of the your wordpress website
 - [sahajananddigital/printing-tools](https://github.com/sahajananddigital/printing-tools) ([1.0](https://github.com/sahajananddigital/printing-tools/releases/tag/1.0), 9 months ago) - Printing Tools
 
@@ -26,9 +26,9 @@
 
 #### 📜 My recent blog posts
 
-- [How to Download an Older Version of a WordPress Plugin](https://vanpariyar.in/blog/how-to-download-older-version-w/) (4 days ago)
+- [How to Download an Older Version of a WordPress Plugin](https://vanpariyar.in/blog/how-to-download-older-version-w/) (5 days ago)
 - [FreeScout on HestiaCP: Fixing 500 Internal Server Errors](https://vanpariyar.in/blog/freescout-on-hestiacp-fixing-500-internal-server-errors/) (5 months ago)
-- [From Community Pain to AI Products: Takeaways from Open Source Weekends](https://vanpariyar.in/blog/from-community-pain-to-ai-products-takeaways-from-open-source-weekends/) (5 months ago)
+- [From Community Pain to AI Products: Takeaways from Open Source Weekends](https://vanpariyar.in/blog/from-community-pain-to-ai-products-takeaways-from-open-source-weekends/) (6 months ago)
 - [Spiritual Youtube Series that i recommend to watch instead of binge watching](https://vanpariyar.in/blog/spiritual-youtube-series-that-i-recommend-to-watch-instead-of-binge-watching/) (6 months ago)
 - [Technical Post-Mortem: Why Real-Time Collaboration Was Pulled from WordPress 7.0](https://vanpariyar.in/blog/technical-post-mortem-why-real-time-collaboration-was-pulled-from-wordpress-7-0/) (7 months ago)
 
@@ -57,7 +57,7 @@ https://github.com/vanpariyar/books
 #### 👯 Check out some of my recent followers
 
 - [dr-bharada](https://github.com/dr-bharada)
-- [iamhoshino](https://github.com/iamhoshino)
+- [Nai64](https://github.com/Nai64)
 - [ihiteshpatel](https://github.com/ihiteshpatel)
 - [BhargaviChaudhary](https://github.com/BhargaviChaudhary)
 - [Maharshjiyani](https://github.com/Maharshjiyani)
