@@ -18,8 +18,8 @@
 
 #### 🔨 My recent Pull Requests
 
-- [Learn/storyrail block](https://github.com/vanpariyar/learning-monorepo/pull/2) on [vanpariyar/learning-monorepo](https://github.com/vanpariyar/learning-monorepo) (5 days ago)
-- [Add Editors Choice block, example blocks, and tests](https://github.com/vanpariyar/learning-monorepo/pull/1) on [vanpariyar/learning-monorepo](https://github.com/vanpariyar/learning-monorepo) (6 days ago)
+- [Learn/storyrail block](https://github.com/vanpariyar/learning-monorepo/pull/2) on [vanpariyar/learning-monorepo](https://github.com/vanpariyar/learning-monorepo) (6 days ago)
+- [Add Editors Choice block, example blocks, and tests](https://github.com/vanpariyar/learning-monorepo/pull/1) on [vanpariyar/learning-monorepo](https://github.com/vanpariyar/learning-monorepo) (1 week ago)
 - [Update wp post views](https://github.com/vanpariyar/wordpress-plugins/pull/17) on [vanpariyar/wordpress-plugins](https://github.com/vanpariyar/wordpress-plugins) (2 weeks ago)
 - [update](https://github.com/vanpariyar/wordpress-plugins/pull/16) on [vanpariyar/wordpress-plugins](https://github.com/vanpariyar/wordpress-plugins) (2 weeks ago)
 - [Update README with merger information](https://github.com/vanpariyar/wp-post-views/pull/60) on [vanpariyar/wp-post-views](https://github.com/vanpariyar/wp-post-views) (2 weeks ago)
