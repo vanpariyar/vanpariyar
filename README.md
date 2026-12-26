@@ -56,11 +56,11 @@ https://github.com/vanpariyar/books
 
 #### 👯 Check out some of my recent followers
 
+- [honeydatax](https://github.com/honeydatax)
 - [dr-bharada](https://github.com/dr-bharada)
 - [Nai64](https://github.com/Nai64)
 - [ihiteshpatel](https://github.com/ihiteshpatel)
 - [BhargaviChaudhary](https://github.com/BhargaviChaudhary)
-- [Maharshjiyani](https://github.com/Maharshjiyani)
 
 #### 💬 Feedback
 
