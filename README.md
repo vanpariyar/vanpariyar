@@ -10,7 +10,7 @@
 
 #### 🔭 Latest releases I've contributed to
 
-- [vanpariyar/wordpress-plugins](https://github.com/vanpariyar/wordpress-plugins) ([sahajanand-post-to-speech/v1.1.1](https://github.com/vanpariyar/wordpress-plugins/releases/tag/sahajanand-post-to-speech/v1.1.1), 2 weeks ago) - WordPress Plugins
+- [vanpariyar/wordpress-plugins](https://github.com/vanpariyar/wordpress-plugins) ([sahajanand-post-to-speech/v1.1.1](https://github.com/vanpariyar/wordpress-plugins/releases/tag/sahajanand-post-to-speech/v1.1.1), 3 weeks ago) - WordPress Plugins
 - [sahajananddigital/wordpress-plugins](https://github.com/sahajananddigital/wordpress-plugins) ([static-search-index/v1.0.3](https://github.com/sahajananddigital/wordpress-plugins/releases/tag/static-search-index/v1.0.3), 1 month ago) - 
 - [vanpariyar/social-gallery-block](https://github.com/vanpariyar/social-gallery-block) ([2.2.0](https://github.com/vanpariyar/social-gallery-block/releases/tag/2.2.0), 1 month ago) - This is the Gutenberg Plugin that fetch the data From the Public Instagram user.
 - [vanpariyar/wp-post-views](https://github.com/vanpariyar/wp-post-views) ([1.23.4](https://github.com/vanpariyar/wp-post-views/releases/tag/1.23.4), 3 months ago) - This is the simple plugin that counts the views of the your wordpress website
@@ -21,8 +21,8 @@
 - [Learn/storyrail block](https://github.com/vanpariyar/learning-monorepo/pull/2) on [vanpariyar/learning-monorepo](https://github.com/vanpariyar/learning-monorepo) (2 weeks ago)
 - [Add Editors Choice block, example blocks, and tests](https://github.com/vanpariyar/learning-monorepo/pull/1) on [vanpariyar/learning-monorepo](https://github.com/vanpariyar/learning-monorepo) (2 weeks ago)
 - [Update wp post views](https://github.com/vanpariyar/wordpress-plugins/pull/17) on [vanpariyar/wordpress-plugins](https://github.com/vanpariyar/wordpress-plugins) (3 weeks ago)
-- [update](https://github.com/vanpariyar/wordpress-plugins/pull/16) on [vanpariyar/wordpress-plugins](https://github.com/vanpariyar/wordpress-plugins) (3 weeks ago)
-- [Update README with merger information](https://github.com/vanpariyar/wp-post-views/pull/60) on [vanpariyar/wp-post-views](https://github.com/vanpariyar/wp-post-views) (3 weeks ago)
+- [update](https://github.com/vanpariyar/wordpress-plugins/pull/16) on [vanpariyar/wordpress-plugins](https://github.com/vanpariyar/wordpress-plugins) (4 weeks ago)
+- [Update README with merger information](https://github.com/vanpariyar/wp-post-views/pull/60) on [vanpariyar/wp-post-views](https://github.com/vanpariyar/wp-post-views) (4 weeks ago)
 
 #### 📜 My recent blog posts
 
@@ -45,7 +45,7 @@ https://github.com/vanpariyar/books
 
 #### ⭐ Recent Stars
 
-- [bacoords/whitman](https://github.com/bacoords/whitman) - A local Markdown editor for macOS built with Gutenberg and Tauri. (5 days ago)
+- [bacoords/whitman](https://github.com/bacoords/whitman) - A local Markdown editor for macOS built with Gutenberg and Tauri. (6 days ago)
 - [stuttter/ludicrousdb](https://github.com/stuttter/ludicrousdb) - LudicrousDB is an advanced database interface for WordPress that supports replication, failover, load balancing, &amp; partitioning (3 weeks ago)
 - [miroslavpejic85/mirotalk](https://github.com/miroslavpejic85/mirotalk) - 🚀 Open-source, self-hosted P2P WebRTC video conferencing for fast, private real-time communication. Create browser-based meeting rooms with no downloads or time limits, plus screen sharing, chat, whiteboard, recording, and collaboration. (2 months ago)
 - [sumanbasuli/bhranti](https://github.com/sumanbasuli/bhranti) - An AI assistant for WordPress that helps you write content, edit pages, and manage site tasks through chat—with native AI connectors, configurable permissions, approvals, and activity logs. (2 months ago)
