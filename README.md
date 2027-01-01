@@ -18,11 +18,11 @@
 
 #### 🔨 My recent Pull Requests
 
+- [Update test methods for one plugin](https://github.com/vanpariyar/wordpress-plugins/pull/22) on [vanpariyar/wordpress-plugins](https://github.com/vanpariyar/wordpress-plugins) (today)
 - [Remove Node modules from from the release](https://github.com/sahajananddigital/wordpress-plugins/pull/8) on [sahajananddigital/wordpress-plugins](https://github.com/sahajananddigital/wordpress-plugins) (1 day ago)
 - [fix: enhance pattern matching in release workflow and add .gitignore …](https://github.com/sahajananddigital/wordpress-plugins/pull/7) on [sahajananddigital/wordpress-plugins](https://github.com/sahajananddigital/wordpress-plugins) (1 day ago)
 - [Restroflow pos](https://github.com/sahajananddigital/wordpress-plugins/pull/6) on [sahajananddigital/wordpress-plugins](https://github.com/sahajananddigital/wordpress-plugins) (1 day ago)
 - [Learn/storyrail block](https://github.com/vanpariyar/learning-monorepo/pull/2) on [vanpariyar/learning-monorepo](https://github.com/vanpariyar/learning-monorepo) (2 weeks ago)
-- [Add Editors Choice block, example blocks, and tests](https://github.com/vanpariyar/learning-monorepo/pull/1) on [vanpariyar/learning-monorepo](https://github.com/vanpariyar/learning-monorepo) (2 weeks ago)
 
 #### 📜 My recent blog posts
 
