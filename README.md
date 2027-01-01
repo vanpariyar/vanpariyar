@@ -10,7 +10,7 @@
 
 #### 🔭 Latest releases I've contributed to
 
-- [sahajananddigital/wordpress-plugins](https://github.com/sahajananddigital/wordpress-plugins) ([restroflow-pos/v1.0.0](https://github.com/sahajananddigital/wordpress-plugins/releases/tag/restroflow-pos/v1.0.0), today) - 
+- [sahajananddigital/wordpress-plugins](https://github.com/sahajananddigital/wordpress-plugins) ([restroflow-pos/v1.0.0](https://github.com/sahajananddigital/wordpress-plugins/releases/tag/restroflow-pos/v1.0.0), 1 day ago) - 
 - [vanpariyar/wordpress-plugins](https://github.com/vanpariyar/wordpress-plugins) ([sahajanand-post-to-speech/v1.1.1](https://github.com/vanpariyar/wordpress-plugins/releases/tag/sahajanand-post-to-speech/v1.1.1), 3 weeks ago) - WordPress Plugins
 - [vanpariyar/social-gallery-block](https://github.com/vanpariyar/social-gallery-block) ([2.2.0](https://github.com/vanpariyar/social-gallery-block/releases/tag/2.2.0), 1 month ago) - This is the Gutenberg Plugin that fetch the data From the Public Instagram user.
 - [vanpariyar/wp-post-views](https://github.com/vanpariyar/wp-post-views) ([1.23.4](https://github.com/vanpariyar/wp-post-views/releases/tag/1.23.4), 3 months ago) - This is the simple plugin that counts the views of the your wordpress website
@@ -18,9 +18,9 @@
 
 #### 🔨 My recent Pull Requests
 
-- [Remove Node modules from from the release](https://github.com/sahajananddigital/wordpress-plugins/pull/8) on [sahajananddigital/wordpress-plugins](https://github.com/sahajananddigital/wordpress-plugins) (today)
-- [fix: enhance pattern matching in release workflow and add .gitignore …](https://github.com/sahajananddigital/wordpress-plugins/pull/7) on [sahajananddigital/wordpress-plugins](https://github.com/sahajananddigital/wordpress-plugins) (today)
-- [Restroflow pos](https://github.com/sahajananddigital/wordpress-plugins/pull/6) on [sahajananddigital/wordpress-plugins](https://github.com/sahajananddigital/wordpress-plugins) (today)
+- [Remove Node modules from from the release](https://github.com/sahajananddigital/wordpress-plugins/pull/8) on [sahajananddigital/wordpress-plugins](https://github.com/sahajananddigital/wordpress-plugins) (1 day ago)
+- [fix: enhance pattern matching in release workflow and add .gitignore …](https://github.com/sahajananddigital/wordpress-plugins/pull/7) on [sahajananddigital/wordpress-plugins](https://github.com/sahajananddigital/wordpress-plugins) (1 day ago)
+- [Restroflow pos](https://github.com/sahajananddigital/wordpress-plugins/pull/6) on [sahajananddigital/wordpress-plugins](https://github.com/sahajananddigital/wordpress-plugins) (1 day ago)
 - [Learn/storyrail block](https://github.com/vanpariyar/learning-monorepo/pull/2) on [vanpariyar/learning-monorepo](https://github.com/vanpariyar/learning-monorepo) (2 weeks ago)
 - [Add Editors Choice block, example blocks, and tests](https://github.com/vanpariyar/learning-monorepo/pull/1) on [vanpariyar/learning-monorepo](https://github.com/vanpariyar/learning-monorepo) (2 weeks ago)
 
